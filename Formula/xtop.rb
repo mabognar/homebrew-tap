@@ -1,7 +1,7 @@
 class Xtop < Formula
   desc "Terminal system monitor written in Rust"
   homepage "https://github.com/mabognar/xtop"
-  version "0.4.5"
+  version "0.4.6"
   license "MIT"
 
   on_macos do
